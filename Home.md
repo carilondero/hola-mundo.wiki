@@ -1,6 +1,6 @@
 Este es un proyecto de código abierto y un landing page, un login y un formulario de registro.
 
-# [ver repositorio](https://github.com/carilondero/hola-mundo)
+# [Ver repositorio](https://github.com/carilondero/hola-mundo)
 
 * [Readme.md](https://github.com/carilondero/hola-mundo/blob/main/README.md)
 
