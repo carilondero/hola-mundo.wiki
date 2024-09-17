@@ -1,0 +1,1 @@
+Este es un proyecto de código abierto de integrantes de la carrera Tecnicatura en programación
